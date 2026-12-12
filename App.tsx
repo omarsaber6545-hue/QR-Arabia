@@ -33,7 +33,7 @@ import { PricingModal } from './src/components/PricingModal';
 import { TestScanSimulationModal } from './src/components/TestScanSimulationModal';
 import { Toast, ToastMessage } from './src/components/Toast';
 import { Footer } from './src/components/Footer';
-import { ScriptAdSlot, NativeAdSlot, AtOptionsAdSlot } from './src/components/AdsSection';
+import { NativeAdSlot, AtOptionsAdSlot } from './src/components/AdsSection';
 
 // Default Luxury Design Configuration
 const DEFAULT_DESIGN: QRDesignConfig = {
@@ -383,14 +383,17 @@ export const App: React.FC = () => {
         }}
       />
 
-      {/* Visible Ad Slot #1 */}
-      <ScriptAdSlot
-        lang={lang}
-        slotId="ad-slot-1"
-        src="https://sufae.com/1/78e291c3a7cf1aee6e4bb9a7d8f2cbc6"
-        labelAr="إعلان"
-        labelEn="Advertisement"
-      />
+      {/* Top Visible Leaderboard Banner Ad (728x90) */}
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
+        <AtOptionsAdSlot
+          lang={lang}
+          slotId="ad-top-728x90"
+          adKey="c820905da00734fc7dee4227c493fe8e"
+          width={728}
+          height={90}
+          src="https://carwheelcn.com/22/c820905da00734fc7dee4227c493fe8e"
+        />
+      </div>
 
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -488,6 +491,16 @@ export const App: React.FC = () => {
                   isGenerating={isGenerating}
                 />
 
+                {/* Bottom Studio Banner Ad 300x250 */}
+                <AtOptionsAdSlot
+                  lang={lang}
+                  slotId="ad-left-300x250"
+                  adKey="3c1e8bfff44814f6fa8154d566e527fe"
+                  width={300}
+                  height={250}
+                  src="https://carwheelcn.com/22/3c1e8bfff44814f6fa8154d566e527fe"
+                />
+
               </div>
 
               {/* Right Column (Live Canvas Preview & Multi-Format Exports) - 5 Cols */}
@@ -565,7 +578,7 @@ export const App: React.FC = () => {
           </div>
         )}
 
-        {/* Native Banner Ad & Bottom Leaderboard Ad (728x90) */}
+        {/* Native Banner Ad & Bottom Visible Banners */}
         <div className="mt-10 space-y-6">
           <NativeAdSlot
             lang={lang}
@@ -581,6 +594,15 @@ export const App: React.FC = () => {
             width={728}
             height={90}
             src="https://carwheelcn.com/22/c820905da00734fc7dee4227c493fe8e"
+          />
+
+          <AtOptionsAdSlot
+            lang={lang}
+            slotId="ad-bottom-320x50"
+            adKey="a5947687e7c40a0bf5bd1e19cf9b4442"
+            width={320}
+            height={50}
+            src="https://carwheelcn.com/22/a5947687e7c40a0bf5bd1e19cf9b4442"
           />
         </div>
 

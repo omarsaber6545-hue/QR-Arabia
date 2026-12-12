@@ -284,7 +284,7 @@ export const AtOptionsAdSlot: React.FC<AtOptionsAdSlotProps> = ({
               }
             };
 
-            const fallbackTimer = window.setTimeout(finish, 5000);
+            const fallbackTimer = window.setTimeout(finish, 2500);
             script.onload = finish;
             script.onerror = finish;
 

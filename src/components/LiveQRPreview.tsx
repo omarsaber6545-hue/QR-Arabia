@@ -133,7 +133,7 @@ export const LiveQRPreview: React.FC<LiveQRPreviewProps> = ({
   };
 
   return (
-    <div className="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 sm:p-7 shadow-2xl backdrop-blur-xl sticky top-24">
+    <div className="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 sm:p-7 shadow-2xl backdrop-blur-xl">
       
       {/* Header with Live Status Indicator */}
       <div className="flex items-center justify-between mb-5">
